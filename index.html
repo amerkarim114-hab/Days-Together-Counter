@@ -1,4 +1,4 @@
-<!doctype html><html lang=ar dir=rtl><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Days Together Counter | Amer Karim</title><meta name=description content="موقع صغير بيحسب بالظبط كام يوم عدّى من تاريخ مهم، وبيقولك المحطة الجاية. الحساب بخوارزمية حقيقية مكتوبة بخمس لغات ونتيجتها واحدة."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet"><style>:root{--ln:rgba(255,255,255,.1);--hdr:rgba(15,26,51,.88);--bg:#0f1a33;--bg2:#14213d;--card:#1b2b4d;--tx:#f4f1ea;--mut:#b7bfd2;--gold:#fca311;--rose:#e5677e;--r:18px}
+<!doctype html><html lang=ar dir=rtl><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Days Together Counter | Amer Karim</title><meta name=description content="كل يوم قضيتوه سوا نجمة في سماء. اسحب التاريخ والمس النجوم."><meta name=theme-color content="#0f1a33"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet"><style>:root{--ln:rgba(255,255,255,.1);--hdr:rgba(15,26,51,.88);--bg:#0f1a33;--bg2:#14213d;--card:#1b2b4d;--tx:#f4f1ea;--mut:#b7bfd2;--gold:#fca311;--rose:#e5677e;--r:18px}
 [data-theme=light]{--ln:rgba(20,33,61,.14);--hdr:rgba(246,243,236,.9);--bg:#f6f3ec;--bg2:#ece5d6;--card:#fff;--tx:#14213d;--mut:#4a5470;--gold:#a85a00;--rose:#b8324f}
 [data-theme=light] .btn.pri{color:#fff}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -13,7 +13,7 @@ canvas#c{position:fixed;inset:0;z-index:0;opacity:.28;pointer-events:none}
 nav{display:flex;gap:6px;align-items:center}nav a{color:var(--mut);padding:6px 12px;border-radius:999px;font-weight:500}nav a:hover{color:var(--tx);background:var(--ln)}
 .tg{background:none;border:1px solid var(--ln);color:var(--tx);border-radius:999px;padding:4px 12px;cursor:pointer;font:inherit}
 .burger{display:none;background:none;border:0;padding:8px;cursor:pointer}.burger i{display:block;width:24px;height:2px;background:var(--tx);margin:5px 0}
-.hero{text-align:center;padding:84px 20px 56px;overflow:hidden;background:linear-gradient(180deg,rgba(20,33,61,.82),rgba(15,26,51,.9))}
+.hero{text-align:center;padding:84px 20px 56px;overflow:hidden;background:linear-gradient(180deg,rgba(20,33,61,.5),rgba(15,26,51,.78))}
 [data-theme=light] .hero{background:linear-gradient(180deg,rgba(236,229,214,.9),rgba(246,243,236,.92))}
 .glow{position:absolute;inset:-40% 20% auto;height:420px;background:radial-gradient(circle,rgba(252,163,17,.22),transparent 65%);pointer-events:none}
 .hello{color:var(--gold);letter-spacing:.5px;margin:0 0 8px;position:relative}
@@ -51,7 +51,20 @@ pre.code{direction:ltr;text-align:left;background:var(--bg);color:var(--tx);bord
 footer{text-align:center;padding:34px 16px 44px;color:var(--mut);border-top:1px solid var(--ln);background:var(--bg)}footer b{letter-spacing:3px;color:var(--tx);font-family:Georgia,serif}
 .rv{transform:none}
 @media(max-width:760px){.burger{display:block}nav{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:var(--bg2);padding:10px 14px 16px;border-bottom:1px solid var(--ln);align-items:stretch}nav.open{display:flex}.cards3,.cards2{grid-template-columns:1fr}.hero{padding-top:56px}.sec{padding:46px 16px}}
-</style><script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);document.documentElement.className="js"}catch(e){}</script></head><body class=""><canvas id=c></canvas><header class=top><a class=brand href="#"><span class=logo>AK</span>AMER KARIM</a><button class=burger aria-label=menu onclick="document.querySelector('nav').classList.toggle('open')"><i></i><i></i><i></i></button><nav><a href="#story">الفكرة</a><a href="#how">إزاي بيحسب؟</a><a href="#leap">ليه السنة الكبيسة مهمة؟</a><a href="#miles">محطات تستاهل الاحتفال</a><a href="#faq">أسئلة شائعة</a><a href="#lab">الأداة</a><a href="#code">الكود</a><button class=tg onclick="var h=document.documentElement,t=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}">&#9788;</button></nav></header><section class=hero><div class=glow></div><p class=hello>أهلًا بيك، ده مشروع من عامر كريم</p><h1><span class=en>Days Together Counter</span><small>عدّاد الأيام اللي قضيناها سوا</small></h1><p class=lead>موقع صغير بيحسب بالظبط كام يوم عدّى من تاريخ مهم، وبيقولك المحطة الجاية. الحساب بخوارزمية حقيقية مكتوبة بخمس لغات ونتيجتها واحدة.</p><div class=cta><a class="btn pri" href="#lab">جرّب الأداة</a><a class=btn href="#code">شوف الكود</a></div><ul class=stats><li><b>365</b><span>يوم في السنة العادية</span></li><li><b>146097</b><span>يوم في كل 400 سنة</span></li><li><b>5</b><span>لغات برمجة</span></li></ul></section><section class="sec alt" id="story"><div class=rv><h2>الفكرة</h2><p class=sub>أي علاقة حلوة ليها تاريخ بداية. السؤال البسيط "من إمتى؟" بيبقى صعب لو عايز الإجابة بالأيام بالظبط، لأن الشهور مش متساوية والسنة الكبيسة بتغيّر الحسبة.</p><p>الموقع ده بيحل المشكلة بخوارزمية حقيقية من غير ما يعتمد على أي مكتبة. بتكتب تاريخ ويطلعلك عدد الأيام والأسابيع وأقرب محطة جاية: اليوم رقم 100 أو 200 وهكذا، أو عيد سنوي كل 365 يوم.</p></div></section><section class="sec" id="how"><div class=rv><h2>إزاي بيحسب؟</h2><p class=sub>بنحوّل أي تاريخ لرقم واحد اسمه "رقم اليوم" من 1 يناير 1970. الفرق بين رقمين هو عدد الأيام بالظبط.</p><div class=cards3><div class=card><span class=n>1</span><h4>نظّم السنة</h4><p>يناير وفبراير بنعتبرهم من السنة اللي قبلها، عشان 29 فبراير يبقى آخر يوم في السنة.</p></div><div class=card><span class=n>2</span><h4>دورات الـ 400 سنة</h4><p>كل دورة فيها 146097 يوم بالظبط، فبنقسم عليها الأول.</p></div><div class=card><span class=n>3</span><h4>معادلة الشهر</h4><p>جوه الدورة بنحسب اليوم بمعادلة (153 × الشهر + 2) ÷ 5، وبنطرح 719468 عشان نظبط البداية على 1970.</p></div></div><div class=tbl><table><tr><th>التاريخ</th><th>رقم اليوم</th></tr><tr><td>1970-01-01</td><td>0</td></tr><tr><td>2000-03-01</td><td>11017</td></tr><tr><td>2024-02-29</td><td>19782</td></tr></table></div></div></section><section class="sec alt" id="leap"><div class=rv><h2>ليه السنة الكبيسة مهمة؟</h2><p class=sub>السنة الشمسية حوالي 365.2425 يوم، عشان كده كل 4 سنين فيه سنة 366 يوم، إلا اللي بتقبل القسمة على 100 ومش على 400.</p><div class=tbl><table><tr><th>السنة</th><th>كبيسة؟</th><th>السبب</th></tr><tr><td>1900</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr><tr><td>2000</td><td>أيوه</td><td>تقبل القسمة على 400</td></tr><tr><td>2024</td><td>أيوه</td><td>تقبل القسمة على 4</td></tr><tr><td>2100</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr></table></div></div></section><section class="sec" id="miles"><div class=rv><h2>محطات تستاهل الاحتفال</h2><div class=tbl><table><tr><th>اليوم</th><th>تقريبًا</th></tr><tr><td>100</td><td>3 شهور و10 أيام</td></tr><tr><td>365</td><td>سنة</td></tr><tr><td>500</td><td>سنة وأربعة شهور</td></tr><tr><td>730</td><td>سنتين</td></tr><tr><td>1000</td><td>سنتين وتلت سنين</td></tr><tr><td>1826</td><td>خمس سنين</td></tr></table></div><p>الموقع بيدوّر على أقرب رقم من النوعين: مضاعفات 100 ومضاعفات 365، ويقولك فاضل كام يوم.</p></div></section><section class="sec alt" id="faq"><div class=rv><h2>أسئلة شائعة</h2><details><summary>لو كتبت تاريخ في المستقبل؟</summary><p>هيعرض عدّ تنازلي بالأيام لحد التاريخ ده.</p></details><details><summary>هل التاريخ بيتحفظ؟</summary><p>أيوه، في المتصفح عندك بس (localStorage). مفيش أي بيانات بتتبعت لأي مكان.</p></details><details><summary>الحساب دقيق؟</summary><p>أيوه، لأن الخوارزمية بتتعامل مع الكبيس بشكل صحيح وبتدي نفس النتيجة بالخمس لغات.</p></details></div></section><section class="sec alt" id="lab"><div class=rv><h2>جرّبها بنفسك</h2><p class=sub>الأداة دي بتشغّل نفس الخوارزمية اللي في الكود، مباشرة في المتصفح.</p><div class=lab><div id=hint>اكتب تاريخ البداية بالشكل YYYY-MM-DD. النهارده هو تاريخ النهاية.</div><input id=i1 placeholder="YYYY-MM-DD"><input id=i2 placeholder="" style="display:none"><div id=out></div></div></div></section><section class="sec" id="code"><div class=rv><h2>الكود بخمس لغات</h2><p class=sub>نفس الخوارزمية مكتوبة بخمس لغات: Python وJavaScript وC++ وGo وJava. أمر <code>bash code/run_all.sh</code> بيشغّلهم كلهم ويتأكد إن الناتج متطابق حرفيًا، والـ GitHub Action بيعمل نفس الشيء مع كل push.</p><div class=tabs><button class="tab on" data-i=0>Python</button><button class="tab" data-i=1>JavaScript</button><button class="tab" data-i=2>C++</button><button class="tab" data-i=3>Go</button><button class="tab" data-i=4>Java</button></div><div class="pane on" data-i=0><p class=fn>code/algo.py</p><pre class=code># Days Together Counter. Author: Amer Karim
+
+.stage{position:relative;z-index:2;padding:34px 12px 18px;text-align:center;background:linear-gradient(180deg,rgba(20,33,61,.9),rgba(15,26,51,.5))}
+.stage h1{font-size:clamp(26px,5vw,44px)}.stage h1 .en{font-size:clamp(30px,6vw,60px)}
+.wheels{display:flex;gap:10px;justify-content:center;margin:18px auto 6px;direction:ltr}
+.wh{width:92px;position:relative}.wh label{display:block;font-size:13px;color:var(--mut)}
+.wl{height:132px;overflow-y:scroll;scroll-snap-type:y mandatory;border-radius:16px;background:var(--card);border:1px solid var(--ln);scrollbar-width:none;padding:44px 0;-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+.wl::-webkit-scrollbar{display:none}.wl div{height:44px;line-height:44px;scroll-snap-align:center;font-size:20px;font-weight:700;color:var(--mut);cursor:pointer}
+.wl div.sel{color:var(--gold);font-size:24px}.wh:after{content:"";position:absolute;left:6px;right:6px;top:calc(50% + 8px);height:44px;transform:translateY(-22px);border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);pointer-events:none;opacity:.6}
+.count{font-size:clamp(54px,14vw,128px);font-weight:800;line-height:1.05;color:var(--tx);margin:6px 0 0}.count small{display:block;font-size:22px;color:var(--gold);font-weight:500}
+.sky{position:relative;max-width:900px;margin:8px auto 0}.sky canvas{width:100%;height:min(68vw,560px);display:block;border-radius:22px;background:radial-gradient(circle at 50% 50%,#1a2a52,#0b1228);border:1px solid var(--ln);touch-action:none;cursor:crosshair}
+.tip{position:absolute;pointer-events:none;background:rgba(15,26,51,.92);border:1px solid var(--gold);border-radius:12px;padding:6px 12px;font-size:15px;transform:translate(-50%,-130%);white-space:nowrap;opacity:0;transition:opacity .15s}
+.hintline{color:var(--mut);font-size:15px;margin:10px 0 0}.chips2{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}.chips2 button{padding:8px 18px;border-radius:999px;border:1px solid var(--gold);background:none;color:var(--gold);font:inherit;cursor:pointer}
+details.cd{max-width:1060px;margin:0 auto}
+</style><script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script></head><body><header class=top><a class=brand href="#"><span class=logo>AK</span>AMER KARIM</a><nav><a href="#milestones">المحطات</a><a href="#about">عن المشروع</a><a href="#code">الكود</a><button class=tg onclick="var h=document.documentElement,t=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}">&#9788;</button></nav></header><section class=stage><p class=hello style="color:var(--gold);margin:0">سماء أيامنا</p><h1><span class=en>Days Together</span></h1><p class=hintline>لف العجلات واختار تاريخ البداية، وكل يوم هيظهر نجمة</p><div class=wheels><div class=wh><label>سنة</label><div class=wl id=wy></div></div><div class=wh><label>شهر</label><div class=wl id=wm></div></div><div class=wh><label>يوم</label><div class=wl id=wd></div></div></div><div class=count><span id=cnt>0</span><small id=sub>يوم سوا</small></div><div class=sky><canvas id=sky></canvas><div class=tip id=tip></div></div><p class=hintline id=hl>المس أي نجمة أو اسحب صباعك عليها وشوف تاريخ اليوم ده</p><div class=chips2><button data-d="2023-02-14">اليوم الأول: 14 فبراير 2023</button><button data-d="2020-06-01">يونيو 2020</button><button data-d="2025-08-09">أغسطس 2025</button><button data-d="2019-12-24">ديسمبر 2019</button></div></section><section class="sec alt" id=milestones><div class=rv><h2>المحطات الجاية</h2><p class=sub>الأرقام الحلوة اللي تستاهل الاحتفال. بتتحسب من تاريخك.</p><div class=cards3 id=ms></div></div></section><section class=sec id=about><div class=rv><h2>إزاي بيحسب؟</h2><p class=sub>كل تاريخ بيتحوّل لرقم يوم من 1970 بخوارزمية days-from-civil، فالفرق بين تاريخين هو عدد الأيام بالظبط حتى مع السنين الكبيسة. النجوم بتترتب بالزاوية الذهبية 137.5° زي بذور عباد الشمس.</p></div></section><section class="sec alt" id=code><div class=rv><details class=cd><summary>الكود (بخمس لغات)</summary><p class=sub>نفس الخوارزمية في Python وJavaScript وC++ وGo وJava، وبيتأكدوا إن الناتج متطابق بـ <code>bash code/run_all.sh</code>.</p><div class=tabs><button class="tab on" data-i=0>Python</button><button class="tab" data-i=1>JavaScript</button><button class="tab" data-i=2>C++</button><button class="tab" data-i=3>Go</button><button class="tab" data-i=4>Java</button></div><div class="pane on" data-i=0><pre class=code># Days Together Counter. Author: Amer Karim
 def dfc(y: int, m: int, d: int) -&gt; int:
     if m &lt;= 2:
         y = y - 1
@@ -82,7 +95,7 @@ def main():
     print(&quot;days to go: &quot; + str(next_milestone(n) - n))
 
 main()
-</pre></div><div class="pane" data-i=1><p class=fn>code/algo.js</p><pre class=code>// Days Together Counter. Author: Amer Karim
+</pre></div><div class="pane" data-i=1><pre class=code>// Days Together Counter. Author: Amer Karim
 function dfc(y, m, d) {
   if ((m &lt;= 2)) {
     y = (y - 1);
@@ -116,7 +129,7 @@ function main() {
   console.log((&quot;days to go: &quot; + String((next_milestone(n) - n))));
 }
 main();
-</pre></div><div class="pane" data-i=2><p class=fn>code/algo.cpp</p><pre class=code>// Days Together Counter. Author: Amer Karim
+</pre></div><div class="pane" data-i=2><pre class=code>// Days Together Counter. Author: Amer Karim
 #include &lt;iostream&gt;
 #include &lt;string&gt;
 #include &lt;vector&gt;
@@ -154,7 +167,7 @@ int main() {
   std::cout &lt;&lt; (&quot;days to go: &quot; + std::to_string((next_milestone(n) - n))) &lt;&lt; &quot;\n&quot;;
   return 0;
 }
-</pre></div><div class="pane" data-i=3><p class=fn>code/algo.go</p><pre class=code>// Days Together Counter. Author: Amer Karim
+</pre></div><div class="pane" data-i=3><pre class=code>// Days Together Counter. Author: Amer Karim
 package main
 
 import (
@@ -203,7 +216,7 @@ func main() {
 }
 
 var _ = strconv.Itoa
-</pre></div><div class="pane" data-i=4><p class=fn>code/Algo.java</p><pre class=code>// Days Together Counter. Author: Amer Karim
+</pre></div><div class="pane" data-i=4><pre class=code>// Days Together Counter. Author: Amer Karim
 public class Main {
 static long[] fillj(long[] a, long v) { java.util.Arrays.fill(a, v); return a; }
 static long dfc(long y, long m, long d) {
@@ -239,11 +252,7 @@ public static void main(String[] args) {
   System.out.println((&quot;days to go: &quot; + String.valueOf((next_milestone(n) - n))));
 }
 }
-</pre></div><h3>الناتج (واحد في اللغات الخمس)</h3><pre class=code>days together: 1386
-next milestone: day 1400
-days to go: 14
-</pre></div></section><footer><b>AMER KARIM</b><p class=small>كل الحسابات بتشتغل في المتصفح عندك. الكود مفتوح على GitHub.</p></footer><script>
-function dfc(y, m, d) {
+</pre></div></details></div></section><footer><b>AMER KARIM</b><p class=small>كل حاجة بتشتغل في المتصفح عندك.</p></footer><script>function dfc(y, m, d) {
   if ((m <= 2)) {
     y = (y - 1);
   }
@@ -268,20 +277,47 @@ function next_milestone(days) {
   return b;
 }
 
-const c=document.getElementById('c'),g=c.getContext('2d');let W,H;function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
-const K='ak_days_together_counter',Q=new URLSearchParams(location.search);let S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}S.visits=(S.visits||0)+1;S.n=S.n||0;
+const MON=['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'],WD=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const K='ak_days_together_counter';let S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}S.visits=(S.visits||0)+1;
+const Q=new URLSearchParams(location.search);
+const cv=document.getElementById('sky'),g=cv.getContext('2d'),tip=document.getElementById('tip');let W,H,DPR=Math.min(2,devicePixelRatio||1);
+function rs(){const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;g.setTransform(DPR,0,0,DPR,0,0)}rs();addEventListener('resize',rs);
+const today=new Date(),T0=dfc(today.getFullYear(),today.getMonth()+1,today.getDate());
+let Y0=2015,Y1=today.getFullYear();
+function fill(id,vals,fmt){const e=document.getElementById(id);e.innerHTML=vals.map(v=>'<div data-v="'+v+'">'+fmt(v)+'</div>').join('');return e}
+const wy=fill('wy',Array.from({length:Y1-Y0+1},(_,i)=>Y0+i),v=>v),wm=fill('wm',Array.from({length:12},(_,i)=>i+1),v=>MON[v-1]),wd=fill('wd',Array.from({length:31},(_,i)=>i+1),v=>v);
+function wval(e){const i=Math.round(e.scrollTop/44);const k=e.children[Math.max(0,Math.min(e.children.length-1,i))];return +k.dataset.v}
+function wset(e,v){const k=[...e.children].findIndex(x=>+x.dataset.v==v);e.scrollTop=k*44;[...e.children].forEach((x,i)=>x.classList.toggle('sel',i==k))}
+let user=false,D={y:2023,m:2,d:14};if(S.a){const p=S.a.split('-').map(Number);D={y:p[0],m:p[1],d:p[2]};user=true}
+let N=0,shown=0,P=[],hov=-1,tipT=0;
+function ymd(n){const dt=new Date(Date.UTC(D.y,D.m-1,D.d+n));return dt}
+function setDate(y,m,d,fromWheel){const dim=new Date(y,m,0).getDate();if(d>dim)d=dim;D={y,m,d};const s=dfc(y,m,d);N=T0-s;if(N<0)N=0;shown=0;S.a=y+'-'+String(m).padStart(2,'0')+'-'+String(d).padStart(2,'0');
+ if(!fromWheel){wset(wy,y);wset(wm,m);wset(wd,d)}
+ const tot=Math.min(6000,Math.max(N+1,next_milestone(N)+1));P=[];const c=Math.min(W,H)*.47/Math.sqrt(tot);for(let i=0;i<tot;i++){const a=i*2.399963,r=c*Math.sqrt(i+.5);P.push([Math.cos(a)*r,Math.sin(a)*r,i])}
+ document.getElementById('sub').textContent=N==0?'اختار تاريخ في الماضي':'يوم سوا، يعني '+Math.floor(N/7)+' أسبوع';
+ const m1=next_milestone(N);const list=[];let q=N;for(let i=0;i<3;i++){q=i==0?m1:next_milestone(q);list.push(q)}
+ document.getElementById('ms').innerHTML=list.map(v=>{const dt=ymd(v);return '<div class=card><h4>اليوم '+v+'</h4><p>'+WD[dt.getUTCDay()]+' '+dt.getUTCDate()+' '+MON[dt.getUTCMonth()]+' '+dt.getUTCFullYear()+'<br>باقي '+(v-N)+' يوم</p></div>'}).join('')}
+let to;function onwheel(){user=true;clearTimeout(to);to=setTimeout(()=>{const y=wval(wy),m=wval(wm),d=wval(wd);if(y==D.y&&m==D.m&&d==D.d)return;[wy,wm,wd].forEach(e=>[...e.children].forEach(x=>x.classList.toggle('sel',false)));[wy,wm,wd].forEach(e=>{const i=Math.round(e.scrollTop/44);e.children[i]&&e.children[i].classList.add('sel')});setDate(y,m,d,true)},120)}
+[wy,wm,wd].forEach(e=>{e.addEventListener('scroll',onwheel);e.addEventListener('click',ev=>{const t=ev.target.closest('[data-v]');if(t){e.scrollTo({top:[...e.children].indexOf(t)*44,behavior:'smooth'})}})});
+document.querySelectorAll('.chips2 button').forEach(b=>b.onclick=()=>{user=true;const p=b.dataset.d.split('-').map(Number);setDate(p[0],p[1],p[2])});
+function heart(x,y,s){g.beginPath();g.moveTo(x,y+s*.3);g.bezierCurveTo(x,y,x-s*.5,y,x-s*.5,y+s*.3);g.bezierCurveTo(x-s*.5,y+s*.6,x,y+s*.8,x,y+s);g.bezierCurveTo(x,y+s*.8,x+s*.5,y+s*.6,x+s*.5,y+s*.3);g.bezierCurveTo(x+s*.5,y,x,y,x,y+s*.3);g.fill()}
+function ms(i){return i>0&&(i%100==0||i%365==0)}
+let rot=0,tt=0,paused=false;
+function frame(){tt++;rot+=.0008;shown=Math.min(N,shown+Math.max(2,N/90));document.getElementById('cnt').textContent=Math.floor(shown).toLocaleString('en');
+ g.clearRect(0,0,W,H);g.save();g.translate(W/2,H/2);g.rotate(rot);
+ for(let k=0;k<P.length;k++){const p=P[k],i=p[2];const lit=i<=shown;if(lit){const h=345-(i/Math.max(1,N))*300;g.fillStyle='hsla('+h+',90%'+','+(60+8*Math.sin(tt*.05+i))+'%,.95)';const r=ms(i)?0:1.6;if(!ms(i)){g.beginPath();g.arc(p[0],p[1],r+(hov==i?3:0),0,7);g.fill()}}else{g.fillStyle='rgba(183,191,210,.22)';g.beginPath();g.arc(p[0],p[1],1,0,7);g.fill()}
+  if(ms(i)){g.fillStyle=lit?'#fca311':'rgba(252,163,17,.35)';heart(p[0]-5,p[1]-5,10+(lit?2*Math.sin(tt*.06):0))}}
+ g.restore();
+ if(!user&&tt%900==0){const A=[[2023,2,14],[2020,6,1],[2025,8,9],[2019,12,24]];const a=A[(tt/900)%A.length];setDate(a[0],a[1],a[2])}
+ if(tipT>0){tipT--;if(!tipT)tip.style.opacity=0}
+ if(!paused)requestAnimationFrame(frame)}
+function at(ev){const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)-W/2,y=(ev.clientY-r.top)-H/2;const c=Math.cos(-rot),s=Math.sin(-rot);const px=x*c-y*s,py=x*s+y*c;let b=-1,bd=1e9;for(const p of P){const d=(p[0]-px)**2+(p[1]-py)**2;if(d<bd){bd=d;b=p[2]}}return bd<400?[b,ev.clientX-r.left,ev.clientY-r.top]:null}
+function pt(ev){const h=at(ev);if(!h){hov=-1;return}hov=h[0];const dt=ymd(h[0]);tip.innerHTML='اليوم '+h[0]+': '+WD[dt.getUTCDay()]+' '+dt.getUTCDate()+' '+MON[dt.getUTCMonth()]+' '+dt.getUTCFullYear()+(h[0]>N?' (لسه جاي)':'');tip.style.left=h[1]+'px';tip.style.top=h[2]+'px';tip.style.opacity=1;tipT=90}
+cv.addEventListener('pointermove',pt);cv.addEventListener('pointerdown',pt);
+document.addEventListener('visibilitychange',()=>{paused=document.hidden;if(!paused)requestAnimationFrame(frame)});
 setInterval(()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}},2000);
-const i1=document.getElementById('i1'),i2=document.getElementById('i2'),out=document.getElementById('out');
-const SAMPLES=[["2023-02-14"], ["2020-06-01"], ["2025-08-09"], ["2019-12-24"]];let user=false,T=0,paused=false;
-function setIn(a,b){i1.value=a;i2.value=b||''}
-if(S.a!==undefined){setIn(S.a,S.b);user=true}else setIn(...SAMPLES[0]);
-function calc(){const a=i1.value,b=i2.value;S.a=a;S.b=b;try{out.textContent=(function(a,b){const p=a.split('-').map(Number);const t=new Date();const s=dfc(p[0],p[1],p[2]),e=dfc(t.getFullYear(),t.getMonth()+1,t.getDate());if(!(p[0]>1900&&p[1]>0&&p[2]>0))return 'Use YYYY-MM-DD';const n=e-s;if(n<0)return 'That date is in the future. Countdown: '+(-n)+' days';const m=next_milestone(n);return 'Days together: '+n+'\nWeeks: '+Math.floor(n/7)+'\nNext milestone: day '+m+' (in '+(m-n)+' days)';})(a,b)}catch(e){out.textContent='...'}}
-i1.oninput=i2.oninput=()=>{user=true;calc()};calc();
-setInterval(()=>{if(!user&&!paused){S.n++;const s=SAMPLES[S.n%SAMPLES.length];setIn(...s);calc();delete S.a}},6000);
-let P=[];function hrt(x,y,s){g.beginPath();g.moveTo(x,y+s*.3);g.bezierCurveTo(x,y,x-s*.5,y,x-s*.5,y+s*.3);g.bezierCurveTo(x-s*.5,y+s*.6,x,y+s*.8,x,y+s);g.bezierCurveTo(x,y+s*.8,x+s*.5,y+s*.6,x+s*.5,y+s*.3);g.bezierCurveTo(x+s*.5,y,x,y,x,y+s*.3);g.fill()}
-function frame(){g.fillStyle='rgba(10,2,8,.22)';g.fillRect(0,0,W,H);if(P.length<60&&T%10==0)P.push({x:Math.random()*W,y:H+20,s:8+Math.random()*26,v:.4+Math.random()*1.6,h:340+Math.random()*30,p:Math.random()*6});P.forEach(p=>{p.y-=p.v;p.x+=Math.sin(T*.02+p.p)*.7;g.fillStyle='hsla('+p.h+',90%,62%,.8)';hrt(p.x,p.y,p.s)});P=P.filter(p=>p.y>-60)}
-document.addEventListener('visibilitychange',()=>{paused=document.hidden;if(!paused)requestAnimationFrame(F)});
-function F(){if(paused)return;T++;try{frame()}catch(e){}requestAnimationFrame(F)}
-if(Q.get('warm'))for(let i=0;i<+Q.get('warm');i++){T++;try{frame()}catch(e){}}
-F();
-</script><script>document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){var i=b.dataset.i;document.querySelectorAll(".tab,.pane").forEach(function(n){n.classList.toggle("on",n.dataset.i===i)})}});(function(){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.08});document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});setTimeout(function(){document.querySelectorAll(".rv").forEach(function(n){n.classList.add("in")})},2500)})()</script></body></html>
+setDate(D.y,D.m,D.d);if(+Q.get('warm')>0){shown=N}
+setTimeout(()=>{wset(wy,D.y);wset(wm,D.m);wset(wd,D.d)},60);
+frame();
+document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){var i=b.dataset.i;document.querySelectorAll(".tab,.pane").forEach(function(n){n.classList.toggle("on",n.dataset.i===i)})}});
+</script></body></html>
