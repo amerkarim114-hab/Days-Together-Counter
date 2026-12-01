@@ -46,10 +46,12 @@ details{background:var(--card);border:1px solid var(--ln);border-radius:14px;pad
 .lab input:focus{outline:2px solid var(--gold)}
 .lab #out{margin-top:14px;padding:16px;border-radius:14px;background:var(--bg2);border:1px solid var(--ln);color:var(--gold);font-family:'Courier New',monospace;font-size:16px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
 pre.code{direction:ltr;text-align:left;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:var(--r);padding:18px;overflow:auto;font-size:13px;line-height:1.6;max-height:420px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;direction:ltr}.tab{padding:7px 18px;border-radius:999px;border:1px solid var(--ln);background:none;color:var(--tx);font:inherit;cursor:pointer}.tab.on{background:var(--gold);color:#1a1200;border-color:var(--gold);font-weight:700}.pane{display:none}.pane.on{display:block}.fn{direction:ltr;text-align:left;color:var(--gold);margin:0 0 6px;font-size:14px}
+.lab2{position:relative;z-index:2;height:80vh;pointer-events:none;padding:30px 20px;text-align:center}.lab2 h2,.lab2 p{display:inline-block;background:rgba(15,26,51,.85);padding:6px 16px;border-radius:12px;margin:4px}.lab2 h2::after{display:none}.expl canvas#c{opacity:1;pointer-events:auto}#hud{position:fixed;left:12px;bottom:12px;z-index:6;direction:ltr;text-align:left;background:rgba(15,26,51,.85);padding:8px 12px;border-radius:12px;font-size:13px;line-height:1.5;color:var(--tx)}
 footer{text-align:center;padding:34px 16px 44px;color:var(--mut);border-top:1px solid var(--ln);background:var(--bg)}footer b{letter-spacing:3px;color:var(--tx);font-family:Georgia,serif}
 .rv{transform:none}
 @media(max-width:760px){.burger{display:block}nav{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;background:var(--bg2);padding:10px 14px 16px;border-bottom:1px solid var(--ln);align-items:stretch}nav.open{display:flex}.cards3,.cards2{grid-template-columns:1fr}.hero{padding-top:56px}.sec{padding:46px 16px}}
-</style><script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);document.documentElement.className="js"}catch(e){}</script></head><body><canvas id=c></canvas><header class=top><a class=brand href="#"><span class=logo>AK</span>AMER KARIM</a><button class=burger aria-label=menu onclick="document.querySelector('nav').classList.toggle('open')"><i></i><i></i><i></i></button><nav><a href="#story">الفكرة</a><a href="#how">إزاي بيحسب؟</a><a href="#leap">ليه السنة الكبيسة مهمة؟</a><a href="#miles">محطات تستاهل الاحتفال</a><a href="#faq">أسئلة شائعة</a><a href="#lab">الأداة</a><a href="#code">الكود</a><button class=tg onclick="var h=document.documentElement,t=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}">&#9788;</button></nav></header><section class=hero><div class=glow></div><p class=hello>أهلًا بيك، ده مشروع من عامر كريم</p><h1><span class=en>Days Together Counter</span><small>عدّاد الأيام اللي قضيناها سوا</small></h1><p class=lead>موقع صغير بيحسب بالظبط كام يوم عدّى من تاريخ مهم، وبيقولك المحطة الجاية. الحساب بخوارزمية حقيقية مكتوبة بخمس لغات ونتيجتها واحدة.</p><div class=cta><a class="btn pri" href="#lab">جرّب الأداة</a><a class=btn href="#code">شوف الكود</a></div><ul class=stats><li><b>365</b><span>يوم في السنة العادية</span></li><li><b>146097</b><span>يوم في كل 400 سنة</span></li><li><b>5</b><span>لغات برمجة</span></li></ul></section><section class="sec alt" id="story"><div class=rv><h2>الفكرة</h2><p class=sub>أي علاقة حلوة ليها تاريخ بداية. السؤال البسيط "من إمتى؟" بيبقى صعب لو عايز الإجابة بالأيام بالظبط، لأن الشهور مش متساوية والسنة الكبيسة بتغيّر الحسبة.</p><p>الموقع ده بيحل المشكلة بخوارزمية حقيقية من غير ما يعتمد على أي مكتبة. بتكتب تاريخ ويطلعلك عدد الأيام والأسابيع وأقرب محطة جاية: اليوم رقم 100 أو 200 وهكذا، أو عيد سنوي كل 365 يوم.</p></div></section><section class="sec" id="how"><div class=rv><h2>إزاي بيحسب؟</h2><p class=sub>بنحوّل أي تاريخ لرقم واحد اسمه "رقم اليوم" من 1 يناير 1970. الفرق بين رقمين هو عدد الأيام بالظبط.</p><div class=cards3><div class=card><span class=n>1</span><h4>نظّم السنة</h4><p>يناير وفبراير بنعتبرهم من السنة اللي قبلها، عشان 29 فبراير يبقى آخر يوم في السنة.</p></div><div class=card><span class=n>2</span><h4>دورات الـ 400 سنة</h4><p>كل دورة فيها 146097 يوم بالظبط، فبنقسم عليها الأول.</p></div><div class=card><span class=n>3</span><h4>معادلة الشهر</h4><p>جوه الدورة بنحسب اليوم بمعادلة (153 × الشهر + 2) ÷ 5، وبنطرح 719468 عشان نظبط البداية على 1970.</p></div></div><div class=tbl><table><tr><th>التاريخ</th><th>رقم اليوم</th></tr><tr><td>1970-01-01</td><td>0</td></tr><tr><td>2000-03-01</td><td>11017</td></tr><tr><td>2024-02-29</td><td>19782</td></tr></table></div></div></section><section class="sec alt" id="leap"><div class=rv><h2>ليه السنة الكبيسة مهمة؟</h2><p class=sub>السنة الشمسية حوالي 365.2425 يوم، عشان كده كل 4 سنين فيه سنة 366 يوم، إلا اللي بتقبل القسمة على 100 ومش على 400.</p><div class=tbl><table><tr><th>السنة</th><th>كبيسة؟</th><th>السبب</th></tr><tr><td>1900</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr><tr><td>2000</td><td>أيوه</td><td>تقبل القسمة على 400</td></tr><tr><td>2024</td><td>أيوه</td><td>تقبل القسمة على 4</td></tr><tr><td>2100</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr></table></div></div></section><section class="sec" id="miles"><div class=rv><h2>محطات تستاهل الاحتفال</h2><div class=tbl><table><tr><th>اليوم</th><th>تقريبًا</th></tr><tr><td>100</td><td>3 شهور و10 أيام</td></tr><tr><td>365</td><td>سنة</td></tr><tr><td>500</td><td>سنة وأربعة شهور</td></tr><tr><td>730</td><td>سنتين</td></tr><tr><td>1000</td><td>سنتين وتلت سنين</td></tr><tr><td>1826</td><td>خمس سنين</td></tr></table></div><p>الموقع بيدوّر على أقرب رقم من النوعين: مضاعفات 100 ومضاعفات 365، ويقولك فاضل كام يوم.</p></div></section><section class="sec alt" id="faq"><div class=rv><h2>أسئلة شائعة</h2><details><summary>لو كتبت تاريخ في المستقبل؟</summary><p>هيعرض عدّ تنازلي بالأيام لحد التاريخ ده.</p></details><details><summary>هل التاريخ بيتحفظ؟</summary><p>أيوه، في المتصفح عندك بس (localStorage). مفيش أي بيانات بتتبعت لأي مكان.</p></details><details><summary>الحساب دقيق؟</summary><p>أيوه، لأن الخوارزمية بتتعامل مع الكبيس بشكل صحيح وبتدي نفس النتيجة بالخمس لغات.</p></details></div></section><section class="sec alt" id="lab"><div class=rv><h2>جرّبها بنفسك</h2><p class=sub>الأداة دي بتشغّل نفس الخوارزمية اللي في الكود، مباشرة في المتصفح.</p><div class=lab><div id=hint>اكتب تاريخ البداية بالشكل YYYY-MM-DD. النهارده هو تاريخ النهاية.</div><input id=i1 placeholder="YYYY-MM-DD"><input id=i2 placeholder="" style="display:none"><div id=out></div></div></div></section><section class="sec" id="code"><div class=rv><h2>الكود بخمس لغات</h2><p class=sub>نفس الخوارزمية مكتوبة بـ Python وC++ وGo وJava وJavaScript. أمر <code>bash code/run_all.sh</code> بيشغّلهم كلهم ويتأكد إن الناتج متطابق، والـ GitHub Action بيعمل نفس الشيء مع كل push.</p><pre class=code># Days Together Counter. Author: Amer Karim
+</style><script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);document.documentElement.className="js"}catch(e){}</script></head><body class=""><canvas id=c></canvas><header class=top><a class=brand href="#"><span class=logo>AK</span>AMER KARIM</a><button class=burger aria-label=menu onclick="document.querySelector('nav').classList.toggle('open')"><i></i><i></i><i></i></button><nav><a href="#story">الفكرة</a><a href="#how">إزاي بيحسب؟</a><a href="#leap">ليه السنة الكبيسة مهمة؟</a><a href="#miles">محطات تستاهل الاحتفال</a><a href="#faq">أسئلة شائعة</a><a href="#lab">الأداة</a><a href="#code">الكود</a><button class=tg onclick="var h=document.documentElement,t=h.getAttribute('data-theme')==='light'?'dark':'light';h.setAttribute('data-theme',t);try{localStorage.setItem('theme',t)}catch(e){}">&#9788;</button></nav></header><section class=hero><div class=glow></div><p class=hello>أهلًا بيك، ده مشروع من عامر كريم</p><h1><span class=en>Days Together Counter</span><small>عدّاد الأيام اللي قضيناها سوا</small></h1><p class=lead>موقع صغير بيحسب بالظبط كام يوم عدّى من تاريخ مهم، وبيقولك المحطة الجاية. الحساب بخوارزمية حقيقية مكتوبة بخمس لغات ونتيجتها واحدة.</p><div class=cta><a class="btn pri" href="#lab">جرّب الأداة</a><a class=btn href="#code">شوف الكود</a></div><ul class=stats><li><b>365</b><span>يوم في السنة العادية</span></li><li><b>146097</b><span>يوم في كل 400 سنة</span></li><li><b>5</b><span>لغات برمجة</span></li></ul></section><section class="sec alt" id="story"><div class=rv><h2>الفكرة</h2><p class=sub>أي علاقة حلوة ليها تاريخ بداية. السؤال البسيط "من إمتى؟" بيبقى صعب لو عايز الإجابة بالأيام بالظبط، لأن الشهور مش متساوية والسنة الكبيسة بتغيّر الحسبة.</p><p>الموقع ده بيحل المشكلة بخوارزمية حقيقية من غير ما يعتمد على أي مكتبة. بتكتب تاريخ ويطلعلك عدد الأيام والأسابيع وأقرب محطة جاية: اليوم رقم 100 أو 200 وهكذا، أو عيد سنوي كل 365 يوم.</p></div></section><section class="sec" id="how"><div class=rv><h2>إزاي بيحسب؟</h2><p class=sub>بنحوّل أي تاريخ لرقم واحد اسمه "رقم اليوم" من 1 يناير 1970. الفرق بين رقمين هو عدد الأيام بالظبط.</p><div class=cards3><div class=card><span class=n>1</span><h4>نظّم السنة</h4><p>يناير وفبراير بنعتبرهم من السنة اللي قبلها، عشان 29 فبراير يبقى آخر يوم في السنة.</p></div><div class=card><span class=n>2</span><h4>دورات الـ 400 سنة</h4><p>كل دورة فيها 146097 يوم بالظبط، فبنقسم عليها الأول.</p></div><div class=card><span class=n>3</span><h4>معادلة الشهر</h4><p>جوه الدورة بنحسب اليوم بمعادلة (153 × الشهر + 2) ÷ 5، وبنطرح 719468 عشان نظبط البداية على 1970.</p></div></div><div class=tbl><table><tr><th>التاريخ</th><th>رقم اليوم</th></tr><tr><td>1970-01-01</td><td>0</td></tr><tr><td>2000-03-01</td><td>11017</td></tr><tr><td>2024-02-29</td><td>19782</td></tr></table></div></div></section><section class="sec alt" id="leap"><div class=rv><h2>ليه السنة الكبيسة مهمة؟</h2><p class=sub>السنة الشمسية حوالي 365.2425 يوم، عشان كده كل 4 سنين فيه سنة 366 يوم، إلا اللي بتقبل القسمة على 100 ومش على 400.</p><div class=tbl><table><tr><th>السنة</th><th>كبيسة؟</th><th>السبب</th></tr><tr><td>1900</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr><tr><td>2000</td><td>أيوه</td><td>تقبل القسمة على 400</td></tr><tr><td>2024</td><td>أيوه</td><td>تقبل القسمة على 4</td></tr><tr><td>2100</td><td>لا</td><td>تقبل القسمة على 100 ومش على 400</td></tr></table></div></div></section><section class="sec" id="miles"><div class=rv><h2>محطات تستاهل الاحتفال</h2><div class=tbl><table><tr><th>اليوم</th><th>تقريبًا</th></tr><tr><td>100</td><td>3 شهور و10 أيام</td></tr><tr><td>365</td><td>سنة</td></tr><tr><td>500</td><td>سنة وأربعة شهور</td></tr><tr><td>730</td><td>سنتين</td></tr><tr><td>1000</td><td>سنتين وتلت سنين</td></tr><tr><td>1826</td><td>خمس سنين</td></tr></table></div><p>الموقع بيدوّر على أقرب رقم من النوعين: مضاعفات 100 ومضاعفات 365، ويقولك فاضل كام يوم.</p></div></section><section class="sec alt" id="faq"><div class=rv><h2>أسئلة شائعة</h2><details><summary>لو كتبت تاريخ في المستقبل؟</summary><p>هيعرض عدّ تنازلي بالأيام لحد التاريخ ده.</p></details><details><summary>هل التاريخ بيتحفظ؟</summary><p>أيوه، في المتصفح عندك بس (localStorage). مفيش أي بيانات بتتبعت لأي مكان.</p></details><details><summary>الحساب دقيق؟</summary><p>أيوه، لأن الخوارزمية بتتعامل مع الكبيس بشكل صحيح وبتدي نفس النتيجة بالخمس لغات.</p></details></div></section><section class="sec alt" id="lab"><div class=rv><h2>جرّبها بنفسك</h2><p class=sub>الأداة دي بتشغّل نفس الخوارزمية اللي في الكود، مباشرة في المتصفح.</p><div class=lab><div id=hint>اكتب تاريخ البداية بالشكل YYYY-MM-DD. النهارده هو تاريخ النهاية.</div><input id=i1 placeholder="YYYY-MM-DD"><input id=i2 placeholder="" style="display:none"><div id=out></div></div></div></section><section class="sec" id="code"><div class=rv><h2>الكود بخمس لغات</h2><p class=sub>نفس الخوارزمية مكتوبة بخمس لغات: Python وJavaScript وC++ وGo وJava. أمر <code>bash code/run_all.sh</code> بيشغّلهم كلهم ويتأكد إن الناتج متطابق حرفيًا، والـ GitHub Action بيعمل نفس الشيء مع كل push.</p><div class=tabs><button class="tab on" data-i=0>Python</button><button class="tab" data-i=1>JavaScript</button><button class="tab" data-i=2>C++</button><button class="tab" data-i=3>Go</button><button class="tab" data-i=4>Java</button></div><div class="pane on" data-i=0><p class=fn>code/algo.py</p><pre class=code># Days Together Counter. Author: Amer Karim
 def dfc(y: int, m: int, d: int) -&gt; int:
     if m &lt;= 2:
         y = y - 1
@@ -80,7 +82,164 @@ def main():
     print(&quot;days to go: &quot; + str(next_milestone(n) - n))
 
 main()
-</pre><h3>الناتج الفعلي</h3><pre class=code>days together: 1386
+</pre></div><div class="pane" data-i=1><p class=fn>code/algo.js</p><pre class=code>// Days Together Counter. Author: Amer Karim
+function dfc(y, m, d) {
+  if ((m &lt;= 2)) {
+    y = (y - 1);
+  }
+  let era = Math.floor(y/400);
+  let yoe = (y - (era * 400));
+  let mp = 9;
+  if ((m &gt; 2)) {
+    mp = (m - 3);
+  } else {
+    mp = (m + 9);
+  }
+  let doy = ((Math.floor(((153 * mp) + 2)/5) + d) - 1);
+  let doe = ((((yoe * 365) + Math.floor(yoe/4)) - Math.floor(yoe/100)) + doy);
+  return (((era * 146097) + doe) - 719468);
+}
+function next_milestone(days) {
+  let a = ((Math.floor(days/100) + 1) * 100);
+  let b = ((Math.floor(days/365) + 1) * 365);
+  if ((a &lt; b)) {
+    return a;
+  }
+  return b;
+}
+function main() {
+  let s = dfc(2023, 2, 14);
+  let e = dfc(2026, 12, 1);
+  let n = (e - s);
+  console.log((&quot;days together: &quot; + String(n)));
+  console.log((&quot;next milestone: day &quot; + String(next_milestone(n))));
+  console.log((&quot;days to go: &quot; + String((next_milestone(n) - n))));
+}
+main();
+</pre></div><div class="pane" data-i=2><p class=fn>code/algo.cpp</p><pre class=code>// Days Together Counter. Author: Amer Karim
+#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;vector&gt;
+
+long long dfc(long long y, long long m, long long d) {
+  if ((m &lt;= 2)) {
+    y = (y - 1);
+  }
+  long long era = (y/400);
+  long long yoe = (y - (era * 400));
+  long long mp = 9;
+  if ((m &gt; 2)) {
+    mp = (m - 3);
+  } else {
+    mp = (m + 9);
+  }
+  long long doy = (((((153 * mp) + 2)/5) + d) - 1);
+  long long doe = ((((yoe * 365) + (yoe/4)) - (yoe/100)) + doy);
+  return (((era * 146097) + doe) - 719468);
+}
+long long next_milestone(long long days) {
+  long long a = (((days/100) + 1) * 100);
+  long long b = (((days/365) + 1) * 365);
+  if ((a &lt; b)) {
+    return a;
+  }
+  return b;
+}
+int main() {
+  long long s = dfc(2023, 2, 14);
+  long long e = dfc(2026, 12, 1);
+  long long n = (e - s);
+  std::cout &lt;&lt; (&quot;days together: &quot; + std::to_string(n)) &lt;&lt; &quot;\n&quot;;
+  std::cout &lt;&lt; (&quot;next milestone: day &quot; + std::to_string(next_milestone(n))) &lt;&lt; &quot;\n&quot;;
+  std::cout &lt;&lt; (&quot;days to go: &quot; + std::to_string((next_milestone(n) - n))) &lt;&lt; &quot;\n&quot;;
+  return 0;
+}
+</pre></div><div class="pane" data-i=3><p class=fn>code/algo.go</p><pre class=code>// Days Together Counter. Author: Amer Karim
+package main
+
+import (
+	&quot;fmt&quot;
+	&quot;strconv&quot;
+)
+
+func fill(a []int, v int) []int {
+	for i := range a {
+		a[i] = v
+	}
+	return a
+}
+
+func dfc(y int, m int, d int) int {
+  if (m &lt;= 2) {
+    y = (y - 1)
+  }
+  era := (y/400)
+  yoe := (y - (era * 400))
+  mp := 9
+  if (m &gt; 2) {
+    mp = (m - 3)
+  } else {
+    mp = (m + 9)
+  }
+  doy := (((((153 * mp) + 2)/5) + d) - 1)
+  doe := ((((yoe * 365) + (yoe/4)) - (yoe/100)) + doy)
+  return (((era * 146097) + doe) - 719468)
+}
+func next_milestone(days int) int {
+  a := (((days/100) + 1) * 100)
+  b := (((days/365) + 1) * 365)
+  if (a &lt; b) {
+    return a
+  }
+  return b
+}
+func main() {
+  s := dfc(2023, 2, 14)
+  e := dfc(2026, 12, 1)
+  n := (e - s)
+  fmt.Println((&quot;days together: &quot; + strconv.Itoa(n)))
+  fmt.Println((&quot;next milestone: day &quot; + strconv.Itoa(next_milestone(n))))
+  fmt.Println((&quot;days to go: &quot; + strconv.Itoa((next_milestone(n) - n))))
+}
+
+var _ = strconv.Itoa
+</pre></div><div class="pane" data-i=4><p class=fn>code/Algo.java</p><pre class=code>// Days Together Counter. Author: Amer Karim
+public class Main {
+static long[] fillj(long[] a, long v) { java.util.Arrays.fill(a, v); return a; }
+static long dfc(long y, long m, long d) {
+  if ((m &lt;= 2L)) {
+    y = (y - 1L);
+  }
+  long era = (y/400L);
+  long yoe = (y - (era * 400L));
+  long mp = 9L;
+  if ((m &gt; 2L)) {
+    mp = (m - 3L);
+  } else {
+    mp = (m + 9L);
+  }
+  long doy = (((((153L * mp) + 2L)/5L) + d) - 1L);
+  long doe = ((((yoe * 365L) + (yoe/4L)) - (yoe/100L)) + doy);
+  return (((era * 146097L) + doe) - 719468L);
+}
+static long next_milestone(long days) {
+  long a = (((days/100L) + 1L) * 100L);
+  long b = (((days/365L) + 1L) * 365L);
+  if ((a &lt; b)) {
+    return a;
+  }
+  return b;
+}
+public static void main(String[] args) {
+  long s = dfc(2023L, 2L, 14L);
+  long e = dfc(2026L, 12L, 1L);
+  long n = (e - s);
+  System.out.println((&quot;days together: &quot; + String.valueOf(n)));
+  System.out.println((&quot;next milestone: day &quot; + String.valueOf(next_milestone(n))));
+  System.out.println((&quot;days to go: &quot; + String.valueOf((next_milestone(n) - n))));
+}
+}
+</pre></div><h3>الناتج (واحد في اللغات الخمس)</h3><pre class=code>days together: 1386
 next milestone: day 1400
 days to go: 14
 </pre></div></section><footer><b>AMER KARIM</b><p class=small>كل الحسابات بتشتغل في المتصفح عندك. الكود مفتوح على GitHub.</p></footer><script>
@@ -125,4 +284,4 @@ document.addEventListener('visibilitychange',()=>{paused=document.hidden;if(!pau
 function F(){if(paused)return;T++;try{frame()}catch(e){}requestAnimationFrame(F)}
 if(Q.get('warm'))for(let i=0;i<+Q.get('warm');i++){T++;try{frame()}catch(e){}}
 F();
-</script><script>(function(){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.08});document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});setTimeout(function(){document.querySelectorAll(".rv").forEach(function(n){n.classList.add("in")})},2500)})()</script></body></html>
+</script><script>document.querySelectorAll(".tab").forEach(function(b){b.onclick=function(){var i=b.dataset.i;document.querySelectorAll(".tab,.pane").forEach(function(n){n.classList.toggle("on",n.dataset.i===i)})}});(function(){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.08});document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});setTimeout(function(){document.querySelectorAll(".rv").forEach(function(n){n.classList.add("in")})},2500)})()</script></body></html>
